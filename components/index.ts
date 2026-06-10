@@ -1,0 +1,7 @@
+export { Header } from './Header'
+export { Hero } from './Hero'
+export { ProjectCard } from './ProjectCard'
+export { Projects } from './Projects'
+export { Skills } from './Skills'
+export { Impact } from './Impact'
+export { Footer } from './Footer'
