@@ -74,7 +74,7 @@ export function Footer() {
             📍 Allen, Texas | 📧 chavinash0419@gmail.com | 📱 732-306-7883
           </p>
           <p className="text-slate-500 text-xs">
-            © {currentYear} Avinash Chennamadhav. AI Architect & FinTech Specialist.
+            © {currentYear} Avinash Chennamadhav. AI Architect & FinTech Conversational AI Specialist.
           </p>
           <p className="text-slate-600 text-xs mt-2">
             Building production-grade LLM systems and autonomous agents at enterprise scale.

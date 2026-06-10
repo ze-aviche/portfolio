@@ -80,16 +80,17 @@ const projects = [
   },
   {
     title: 'Agentic AI Contact Center Pipeline',
-    shortDesc: 'Enterprise LLM/RAG System at JPMorgan Chase',
+    shortDesc: 'Enterprise LLM/RAG System for Customer Service',
     fullDesc: 'Production agentic AI pipeline deployed across 10,000+ agents handling millions of customer interactions. Integrates NLU intent classification, slot filling, RAG-backed knowledge retrieval, and LLM-powered fallback handling. Achieved 32% self-service deflection and 90-second average handle time reduction. Deployed with 99.99% reliability across multi-region AWS infrastructure with real-time agent assist capabilities.',
     architecture: [
-      'Amazon Connect (contact flows)',
+      'Amazon Connect',
       'Amazon Bedrock + Claude (LLM orchestration)',
       'Amazon Lex (NLU/NLP)',
       'Kinesis Streams (event pipeline)',
       'Lambda (serverless compute)',
       'DynamoDB (state management)',
       'Vector DB (embeddings/RAG)',
+      'MCP (agent protocols)',
     ],
     aiTools: [
       'Claude (agentic reasoning)',

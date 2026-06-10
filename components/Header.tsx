@@ -18,7 +18,7 @@ export function Header() {
           </div>
           <div>
             <p className="text-sm font-semibold text-cyan-400">Avinash Chennamadhav</p>
-            <p className="text-xs text-slate-400">AI Architect</p>
+            <p className="text-xs text-slate-400">AI Architect & FinTech Contact Center AI Specialist</p>
           </div>
         </div>
         
