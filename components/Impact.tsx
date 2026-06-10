@@ -33,7 +33,7 @@ const impactMetrics = [
 const achievements = [
   {
     title: 'Enterprise AI Deployment',
-    description: 'Led agentic AI architecture for 10,000+ contact center agents at JPMorgan Chase, handling millions of real-time customer interactions with 99.99% reliability.',
+    description: 'Led agentic AI architecture for 10,000+ contact center agents, handling millions of real-time customer interactions with 99.99% reliability.',
   },
   {
     title: 'RAG System Design',
@@ -45,7 +45,7 @@ const achievements = [
   },
   {
     title: 'Real-time Analytics',
-    description: 'Designed custom AI-powered analytics platform ingesting near-real-time contact center data for 12+ Chase product teams and executive dashboards.',
+    description: 'Designed custom AI-powered analytics platform ingesting near-real-time contact center data for 12+ product teams and executive dashboards.',
   },
   {
     title: 'Autonomous Agents',

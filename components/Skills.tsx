@@ -25,7 +25,7 @@ const skillCategories = [
   },
   {
     category: 'FinTech & Compliance',
-    skills: ['SOC 2 Compliance', 'JWT/OAuth', 'AWS WAF', 'Secrets Management', 'TLS Encryption', 'JPMC-grade Security'],
+    skills: ['SOC 2 Compliance', 'JWT/OAuth', 'AWS WAF', 'Secrets Management', 'TLS Encryption', 'Enterprise-grade Security'],
   },
   {
     category: 'Full-Stack Engineering',
