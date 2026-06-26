@@ -5,6 +5,40 @@ import { ProjectCard } from './ProjectCard'
 
 const projects = [
   {
+    title: 'OptimizeCC',
+    shortDesc: 'AI Contact Center Audit Platform',
+    fullDesc: 'OptimizeCC is an AI-powered SaaS platform that audits contact centers and surfaces $500K–$2M in improvement opportunities, delivering a prioritized implementation roadmap. It combines a marketing site, customer portal, and admin console: customers complete a multi-step audit intake, then receive a dark-themed gap analysis across eight operational categories (agent coaching, knowledge management, quality assurance, and more) with capability scoring, industry benchmarking, and projected financial impact. Claude agents drive the underlying gap analysis.',
+    architecture: [
+      'Next.js 16 (App Router + Turbopack)',
+      'TypeScript + Tailwind CSS v4',
+      'shadcn/ui + Base UI + Framer Motion',
+      'Recharts (data visualization)',
+      'FastAPI + Python (backend)',
+      'PostgreSQL + SQLAlchemy + JWT auth',
+    ],
+    aiTools: [
+      'Claude API (gap analysis agents)',
+      'Claude Code (development)',
+      'Prompt Engineering',
+    ],
+    aiConcepts: [
+      'AI-Driven Gap Analysis',
+      'Capability Scoring',
+      'Industry Benchmarking',
+      'ROI Modeling',
+      'Recommendation Prioritization',
+    ],
+    metrics: [
+      { label: 'Opportunity Range', value: '$500K–$2M' },
+      { label: 'Audit Categories', value: '8' },
+      { label: 'Intake Steps', value: '6' },
+    ],
+    links: [
+      { label: 'GitHub', url: 'https://github.com/ze-aviche/curve-jp', icon: 'github' },
+    ],
+    tags: ['B2B SaaS', 'AI Audit', 'Contact Center', 'Full-Stack'],
+  },
+  {
     title: 'Skove.app',
     shortDesc: 'Autonomous Agent Platform for SMBs',
     fullDesc: 'Skove is a sophisticated autonomous agent platform where users deploy background agents to monitor and take action on their behalf. Agents intelligently monitor flight prices, job listings, rental opportunities, and social media, executing sophisticated multi-step workflows with human-in-the-loop approval gates. Built for scale with a full developer SDK enabling third-party agent creation.',
